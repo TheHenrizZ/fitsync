@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FitSync</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- HEADER -->
+
+    <header>
+
+      <h1>FitSync</h1>
+
+      <p>
+        Seu treino inteligente
+      </p>
+
+    </header>
+
+    <!-- CARD TREINO -->
+
+    <section class="card">
+
+      <h2>Treino de Hoje</h2>
+      <div class="tabs">
+
+  <button onclick="changeWorkout('A')">
+    Treino A
+  </button>
+
+  <button onclick="changeWorkout('B')">
+    Treino B
+  </button>
+
+  <button onclick="changeWorkout('C')">
+    Treino C
+  </button>
+
+</div>
+
+      <div id="exerciseList"></div>
+
+      <button onclick="finishWorkout()">
+        Concluir treino
+      </button>
+
+    </section>
+
+    <!-- PROGRESSO -->
+<section class="card">
+
+  <h2>Descanso</h2>
+
+  <div class="timer">
+
+    <h1 id="timer">
+      60
+    </h1>
+
+  </div>
+
+  <div class="timer-buttons">
+
+    <button onclick="startTimer()">
+      Iniciar
+    </button>
+
+    <button onclick="resetTimer()">
+      Resetar
+    </button>
+
+  </div>
+
+</section>
+    <section class="card">
+
+      <h2>Seu progresso</h2>
+
+      <div class="progress">
+
+        <div class="progress-fill"
+             id="progressFill">
+        </div>
+
+      </div>
+
+      <p id="progressText">
+        0 treinos concluídos
+      </p>
+
+    </section>
+
+    <!-- MENU -->
+
+    <nav>
+
+      <button>🏠</button>
+      <button>💪</button>
+      <button>📈</button>
+      <button>⚙️</button>
+
+    </nav>
+
+  </div>
+  <script src="exercicios.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
